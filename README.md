@@ -24,6 +24,52 @@
 </div>
 
 ---
+## 🖥️ Интерфейс программы
+
+<p align="center">
+  <img src="./1.jpg" width="100%" alt="Главная страница CleanCore">
+</p>
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <b>🧹 Очистка системы</b>
+      <br><br>
+      <a href="./2.jpg">
+        <img src="./2.jpg" width="100%" alt="Очистка системы">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <b>🎮 Игровой центр</b>
+      <br><br>
+      <a href="./3.jpg">
+        <img src="./3.jpg" width="100%" alt="Игровой центр">
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <b>📦 Удаление программ</b>
+      <br><br>
+      <a href="./4.jpg">
+        <img src="./4.jpg" width="100%" alt="Удаление программ">
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <b>📊 Мониторинг оборудования</b>
+      <br><br>
+      <a href="./5.jpg">
+        <img src="./5.jpg" width="100%" alt="Мониторинг">
+      </a>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <i>Нажмите на изображение для просмотра в полном размере</i>
+</p>
+
+---
 
 ## О программе
 
