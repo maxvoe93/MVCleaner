@@ -1,5 +1,10 @@
 # MVCleaner
 
+[![Скачать MVCleaner.exe](https://img.shields.io/badge/Скачать-MVCleaner.exe-16803C?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/maxvoe93/MVCleaner/releases/download/v2.0.0-rc.1/MVCleaner.exe)
+
+
+Windows 10 / 11 x64 · v2.0.0-rc.1 · Предварительная версия без цифровой подписи / Unsigned pre-release
+
 [Русский](README_RU.md) · [Releases](../../releases) · [Feedback](../../issues)
 
 Free Windows maintenance and diagnostics for Windows 10 (build 19041 or newer) and Windows 11 x64. By Maxim Voevodin (@maxvoe93). Previously distributed as CleanCore. No ads, registration, subscription or product telemetry. Source code is private.
