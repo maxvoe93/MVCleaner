@@ -1,207 +1,44 @@
-<div align="center">
+# MVCleaner
 
-# ⚡ CleanCore
+[Русский](README_RU.md) · [Releases](../../releases) · [Feedback](../../issues)
 
-### Комплексная очистка и обслуживание Windows
+Free Windows maintenance and diagnostics for Windows 10 (build 19041 or newer) and Windows 11 x64. By Maxim Voevodin (@maxvoe93). Previously distributed as CleanCore. No ads, registration, subscription or product telemetry. Source code is private.
 
-![Version](https://img.shields.io/badge/Version-1.4.4-00b894?style=for-the-badge)
-![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4?style=for-the-badge)
-![Platform](https://img.shields.io/badge/Platform-x64-6366f1?style=for-the-badge)
-![Free](https://img.shields.io/badge/Price-Free-22c55e?style=for-the-badge)
+**2.0.0 is an unsigned release candidate.** The current test matrix covers Windows 11 x64 with AMD graphics. Clean installation, upgrade, repair and removal on Windows 10 and 11 await testing in licensed virtual machines.
 
-![Downloads](https://img.shields.io/github/downloads/maxvoe93/CleanCore/total?style=flat-square&color=00b894&label=Downloads)
-![Stars](https://img.shields.io/github/stars/maxvoe93/CleanCore?style=flat-square&color=yellow)
-![Issues](https://img.shields.io/github/issues/maxvoe93/CleanCore?style=flat-square)
+## Choose a download
 
-**Бесплатно • Без рекламы • Без регистрации • Без телеметрии**
+Open Releases and check the version, release notes and signature status. A release marked Pre-release is a test build. The first public version was CleanCore 1.4.4. The following instructions apply to MVCleaner 2.0.0.
 
-[![Download](https://img.shields.io/badge/⬇_СКАЧАТЬ_CLEANCORE-00b894?style=for-the-badge)](https://github.com/maxvoe93/CleanCore/releases/tag/v1.4.4)
+- **MVCleaner.exe** runs directly with a local profile. No separate .NET installation is needed.
+- **MVCleaner-Portable.zip** must be extracted to a writable local folder. Keep Data next to the executable.
+- **MVCleaner-Setup.msi** installs for the current user with a Start menu shortcut.
 
-[Все версии](https://github.com/maxvoe93/CleanCore/releases) •
-[Сообщить об ошибке](https://github.com/maxvoe93/CleanCore/issues) •
-[Предложить функцию](https://github.com/maxvoe93/CleanCore/issues/new)
+Download SHA256SUMS.txt alongside the selected file. Compare the entire hash with the output of `Get-FileHash .\MVCleaner.exe -Algorithm SHA256` using the appropriate filename. A matching checksum alone does not authenticate the publisher. Review the release notes before running unsigned software. Keep Windows security protections enabled.
 
-</div>
+## Upgrade from CleanCore
 
----
-## 🖥️ Интерфейс программы
+Exit all versions. Back up the entire profile and restore any important items before moving disks. EXE and MSI share `%LOCALAPPDATA%\CleanCore`. The MSI upgrade from 1.4.4 still needs validation on clean systems. Use an isolated Portable folder for a trial. For Portable, keep the same Data folder. Profiles from before 1.5 get a database backup during migration. Avoid running two versions together.
 
-<p align="center">
-  <img src="./1.jpg" width="100%" alt="Главная страница CleanCore">
-</p>
+## What you can do
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <b>🧹 Очистка системы</b>
-      <br><br>
-      <a href="./2.jpg">
-        <img src="./2.jpg" width="100%" alt="Очистка системы">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <b>🎮 Игровой центр</b>
-      <br><br>
-      <a href="./3.jpg">
-        <img src="./3.jpg" width="100%" alt="Игровой центр">
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <b>📦 Удаление программ</b>
-      <br><br>
-      <a href="./4.jpg">
-        <img src="./4.jpg" width="100%" alt="Удаление программ">
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <b>📊 Мониторинг оборудования</b>
-      <br><br>
-      <a href="./5.jpg">
-        <img src="./5.jpg" width="100%" alt="Мониторинг">
-      </a>
-    </td>
-  </tr>
-</table>
+Review cleanup candidates and exclusions, inspect disk usage and duplicates, find games and caches, manage installed apps and startup entries, review hardware and SMART readings, open Windows tools and inspect operation history. Availability depends on hardware and Windows permissions.
 
-<p align="center">
-  <i>Нажмите на изображение для просмотра в полном размере</i>
-</p>
+Preview files before confirming. Exit apps when prompted. The MVCleaner bin and game bin keep files on disk until permanent deletion. External uninstallers and Windows tools have separate effects. Back up saves and important files first. F1 opens section help.
 
----
+Use **About** to choose language, check GitHub for updates or preview a local diagnostic report. Update checks are optional. No report is sent automatically. See [Privacy](PRIVACY.md), [Security](SECURITY.md) and [third-party notices](THIRD_PARTY_NOTICES.md).
 
-## О программе
+## Feedback
 
-**CleanCore** — бесплатная многофункциональная утилита
-для очистки, диагностики и обслуживания Windows.
+Include version, Windows build, steps, expected behavior and actual result. Remove personal data before posting. Never upload profiles or full logs. For sensitive reports see SECURITY.md.
+## Disk space history
 
-Объединяет инструменты для очистки системы, анализа
-дискового пространства, управления установленными
-программами, обслуживания игр и мониторинга оборудования.
+Open “Where did my space go?”, select a local drive or folder and take a snapshot. Repeat later for the same location. Choose two snapshots or a period ending at the selected date and click Compare. Moves require a matching identity on the same NTFS volume. Non-comparable rows are excluded from totals. Parent folder growth includes child folders.
 
-Вы сами решаете, какие файлы удалить.
-Перед очисткой можно посмотреть расположение файлов,
-занимаемый объём и возможные последствия удаления.
+Switch charts between free space on the whole drive, selected folder size and cache categories. Cache detection uses known paths and names. The 90-day forecast requires a steady decline and at least five observations spanning seven days. It is an estimate.
 
-Программа работает локально, имеет полностью
-русскоязычный интерфейс и не требует отдельной установки .NET.
+History and schedule lets you remove snapshots or opt into daily or weekly scans for one location while the app runs. Recording stops at 60 snapshots or 512 MB. Snapshots contain paths and metadata only. New exclusions do not alter earlier snapshots. CSV exports contain full paths. Clearing history leaves your files intact.
 
-## 🚀 Возможности
+## Why is my PC slow?
 
-| Раздел | Возможности |
-|---|---|
-| 🏠 Главная | Состояние компьютера и показатели оборудования |
-| 🧹 Очистка системы | Временные файлы Windows, кеши браузеров и приложений |
-| 🎮 Игровой центр | Поиск игр, очистка кешей шейдеров и игровых отчётов |
-| 📦 Удаление программ | Деинсталляция приложений и поиск остаточных файлов |
-| 🛡️ Антивирусы | Просмотр защиты и официальные средства удаления |
-| 🚀 Автозагрузка | Управление запуском приложений вместе с Windows |
-| 💾 Анализ дисков | Интерактивная карта пространства и поиск крупных файлов |
-| 🔍 Поиск дубликатов | Сравнение содержимого файлов с помощью SHA-256 |
-| 📊 Мониторинг | CPU, GPU, RAM, температуры, SMART и сеть |
-| 🛠️ Инструменты Windows | Диагностика, восстановление и системные утилиты |
-| 📋 История | Статистика очистки и журнал операций |
-| ⚙️ Настройки | Персонализация, исключения и параметры работы |
-
----
-
-## 🎮 Для геймеров
-
-CleanCore содержит отдельный раздел для обслуживания
-игрового компьютера.
-
-- Автоматический поиск установленных игр.
-- Ручное добавление игровых каталогов.
-- Анализ занимаемого пространства.
-- Очистка поддерживаемых кешей шейдеров.
-- Поиск игровых кешей и отчётов об ошибках.
-- Отдельная корзина игровых файлов.
-- Управление схемами электропитания.
-- Мониторинг нагрузки и температур.
-
-> Очистка шейдеров может привести к повторной компиляции
-> и временным подтормаживаниям в играх.
-
-## 🔒 Конфиденциальность и контроль
-
-- Отсутствие рекламы и продуктовой телеметрии.
-- Работа без регистрации.
-- Локальная обработка данных.
-- Предварительный просмотр файлов.
-- Подтверждение операций очистки.
-- Встроенная корзина с возможностью восстановления.
-- Настраиваемые исключения.
-- Отсутствие обязательного подключения к интернету.
-
----
-
-## 📥 Скачать CleanCore
-
-| Версия | Описание | Скачать |
-|---|---|---|
-| EXE | Запуск без установки. Рекомендуется | [Скачать](https://github.com/maxvoe93/CleanCore/releases/download/v1.4.4/CleanCore.exe) |
-| Portable | Переносная версия с локальным профилем | [Скачать](https://github.com/maxvoe93/CleanCore/releases/download/v1.4.4/CleanCore-Portable.zip) |
-| Installer | Установщик Windows | [Скачать](https://github.com/maxvoe93/CleanCore/releases/download/v1.4.4/CleanCore-Setup.msi) |
-| Руководство | Инструкция пользователя | [Открыть](https://github.com/maxvoe93/CleanCore/releases/download/v1.4.4/GUIDE.txt) |
-| SHA-256 | Контрольные суммы файлов | [Скачать](https://github.com/maxvoe93/CleanCore/releases/download/v1.4.4/SHA256SUMS.txt) |
-
-## 💻 Системные требования
-
-| Параметр | Требование |
-|---|---|
-| Операционная система | Windows 10 (2004+) / Windows 11 |
-| Архитектура | x64 |
-| Язык интерфейса | Русский |
-| Установка .NET | Не требуется |
-| Интернет | Не требуется для основной работы |
-| Стоимость | Бесплатно |
-
-## ⚠️ Важная информация
-
-Программа находится на этапе публичного бета-тестирования.
-
-Исполняемые файлы пока не имеют цифровой подписи.
-Windows может отображать предупреждение при запуске.
-
-Перед очисткой внимательно проверяйте выбранные файлы.
-
-Файлы, перемещённые во встроенную корзину CleanCore,
-продолжают занимать место до окончательного удаления.
-
-Операции внешних деинсталляторов и инструментов Windows
-выполняются вне встроенной корзины.
-
-Доступность отдельных датчиков зависит от оборудования
-и установленных драйверов.
-
----
-
-## 💬 Обратная связь
-
-Нашли ошибку или хотите предложить новую функцию?
-
-[Создать обращение](https://github.com/maxvoe93/CleanCore/issues/new)
-
-При сообщении об ошибке желательно указать:
-
-- Версию CleanCore.
-- Версию Windows.
-- Описание проблемы.
-- Последовательность действий.
-- Скриншот без персональных данных.
-
----
-
-<div align="center">
-
-### ⭐ Поддержать проект
-
-Если CleanCore оказался полезным, поставьте звёздочку
-этому репозиторию.
-
-**Автор — [maxvoe93](https://github.com/maxvoe93)**
-
-Разработано с использованием OpenAI Codex.
-
-</div>
+Open Monitoring and start a measurement. Reproduce the slowdown, then review the observation periods, evidence and suggested checks. The report distinguishes sustained load from short peaks. Missing counters are marked unavailable. Windows events cover the preceding 24 hours. Tool links take you to a relevant panel without running a command.
